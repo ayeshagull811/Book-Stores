@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Peer-e-kamil ",
+    "author": " Umera Ahmed",
+    "coverImage": "https://fareedbookcentre.com/cdn/shop/files/5E5830E6-2B51-48E0-9787-4C8390EB9FE7.jpg?v=1705073044",
+    "description": "It tells the inspiring journey of Imama and Salar as they face life's challenges and find true meaning through spirituality and perseverance.",
+    "pageCount": 1000,
+    "isRead": false,
+    "genre": "spirituality"
+  },
+  {
+    "id": 2,
+    "title": "Jannat kay pattay",
+    "author": "Nimra Ahmed",
+    "coverImage": "https://duabookpalace.com/cdn/shop/products/dua-book-palace-online-jannat-kay-pattay-38677333508328.png?v=1663839175",
+    "description": "The story highlights themes of hope, trust, and the power of destiny",
+    "pageCount":1100,
+    "isRead": true,
+    "genre": "spirituality"
+  },
+  {
+    "id": 3,
+    "title": "Amar bail",
+    "author": "Umera Ahmedr",
+    "coverImage": "https://karachibookshop.com/cdn/shop/files/karachibookurduCATLOG-12.jpg?v=1714826755&width=823",
+    "description": "Amar Bail is a tragic love story set against the backdrop of political corruption and power in Pakistan",
+    "pageCount": 1000,
+    "isRead": false,
+    "genre": "political fiction"
+  },
+  {
+    "id": 4,
+    "title": "Namal",
+    "author": "Nimra Ahmed",
+    "coverImage": "https://tehzibsons.com/wp-content/uploads/2024/06/Namal-Urdu-Novel-Complete-Book-by-Nimra-Ahmed-Hard-Cover-1166x1536.webp",
+    "description": "Namal is a gripping Urdu thriller that intertwines crime, mystery, and family dynamics in a thought-provoking narrative",
+    "pageCount": 180,
+    "isRead": true,
+    "genre": "crime thriller"
+  }
+]

@@ -8,7 +8,7 @@ function AddBook() {
   const [coverImage, setCoverImage] = useState("");
   const [description, setDescription] = useState("");
   const [pageCount, setPageCount] = useState("");
-  const [genre, setGenre] = useState("");
+  const [genre, setGenre] = useState("");``
   const [bookList, setBookList] = useState([]);
   const id = books.length + 1;
   const [newData, setNewData] = useState({

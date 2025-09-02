@@ -8,7 +8,7 @@ function AddBook() {
   const [coverImage, setCoverImage] = useState("");
   const [description, setDescription] = useState("");
   const [pageCount, setPageCount] = useState("");
-  const [genre, setGenre] = useState("");``
+  const [genre, setGenre] = useState("");
   const [bookList, setBookList] = useState([]);
   const id = books.length + 1;
   const [newData, setNewData] = useState({
@@ -51,7 +51,7 @@ function AddBook() {
         </h1>
 
         <div className="flex flex-col">
-          <form onSubmit={handleSubmit} className="space-y-4">
+          <form onSubmit={handleSubmit} className="space-y-4" >
             <input
               name="title"
               placeholder="Title"
